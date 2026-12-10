@@ -3,4 +3,5 @@
 -hosts: localHost
 task:
   -name: Ubuntu
+  -services: started
   -status: yes
