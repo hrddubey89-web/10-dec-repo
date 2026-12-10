@@ -1,7 +1,0 @@
----
--name: ec2
--hosts: localHost
-task:
-  -name: Nginx
-  -services: started
-  -status: yes
