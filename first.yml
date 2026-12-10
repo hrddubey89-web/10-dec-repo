@@ -1,0 +1,6 @@
+---
+-name: ec2
+-hosts: localHost
+task:
+  -name: Ubuntu
+  -status: yes
