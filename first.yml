@@ -2,6 +2,6 @@
 -name: ec2
 -hosts: localHost
 task:
-  -name: Ubuntu
+  -name: Nginx
   -services: started
   -status: yes
